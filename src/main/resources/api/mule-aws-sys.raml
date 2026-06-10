@@ -1,0 +1,30 @@
+#%RAML 1.0
+title: Mule-Aws-sys
+description: This Api is created as part of the demo for an poc of Mule to AWS
+
+/appointment:
+  get:
+    queryParameters:
+      id:
+        type: string
+        required: true
+        example: "PT-123"
+    responses:
+      200:
+        body:
+          application/json:
+            example:
+              [
+                {
+                  "appointmentId": "PT-123",
+                  "date": "22-01-2026",
+                  "time": "21:00",
+                  "duration": "15 Min"
+                },
+                {
+                  "appointmentId": "PT-123",
+                  "date": "22-01-2026",
+                  "time": "21:00",
+                  "duration": "15 Min"
+                }
+              ]
